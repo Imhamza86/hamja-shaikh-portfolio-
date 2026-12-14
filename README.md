@@ -88,7 +88,7 @@ A light theme is included. Both themes use the same semantic CSS variables.
 - No public email or LinkedIn URL has been supplied, so neither is fabricated.
 - No portrait or project screenshots were supplied; the design uses an original typographic identity graphic instead.
 - Project details reflect the supplied brief and should be updated as implementation status changes.
-- The site has not yet been deployed or tested in a real browser as part of this source-package creation.
+- The site has not yet been deployed or tested in a real browser as part of this source-package creation. GitHub Actions will perform the first automated build after the initial push.
 
 ## Repository quality
 
